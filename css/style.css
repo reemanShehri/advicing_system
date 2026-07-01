@@ -1,0 +1,547 @@
+/* Name: [YOUR FULL NAME] */
+/* University ID: [YOUR ID] */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7fc;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ---------- Navbar ---------- */
+header {
+    background-color: #1a2a4a;
+    color: white;
+    padding: 0 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    flex-wrap: wrap;
+}
+
+nav .logo h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffd700;
+}
+
+nav .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+nav .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav .nav-links li a:hover {
+    background-color: #ffd700;
+    color: #1a2a4a;
+}
+
+/* ---------- Main Content ---------- */
+main {
+    flex: 1;
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #1a2a4a;
+    color: #ccc;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+/* ---------- Login Page ---------- */
+.login-page {
+    background: linear-gradient(135deg, #1a2a4a, #2c3e6b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background: white;
+    padding: 40px 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-container h2 {
+    text-align: center;
+    color: #1a2a4a;
+    margin-bottom: 25px;
+}
+
+.login-container .input-group {
+    margin-bottom: 18px;
+}
+
+.login-container label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1a2a4a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background-color: #ffd700;
+    color: #1a2a4a;
+}
+
+.error-msg {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.hint {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #777;
+}
+
+/* ---------- Dashboard Cards ---------- */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    border-left: 5px solid #ffd700;
+}
+
+.card h3 {
+    color: #1a2a4a;
+    margin-bottom: 5px;
+}
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2c3e6b;
+}
+
+/* ---------- Tables & Forms ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+th {
+    background: #1a2a4a;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary { background: #1a2a4a; color: white; }
+.btn-primary:hover { background: #2c3e6b; }
+
+.btn-success { background: #28a745; color: white; }
+.btn-success:hover { background: #1e7e34; }
+
+.btn-danger { background: #dc3545; color: white; }
+.btn-danger:hover { background: #c82333; }
+
+.btn-warning { background: #ffc107; color: #333; }
+.btn-warning:hover { background: #e0a800; }
+
+form .form-group {
+    margin-bottom: 15px;
+}
+form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+form input, form select, form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+
+/* ============================================
+   HEADER المتطور - يضاف في نهاية style.css
+   ============================================ */
+
+/* ------ الهيدر العام ------ */
+.main-header {
+    background: linear-gradient(135deg, #0f1a30 0%, #1a2a4a 50%, #243b66 100%);
+    padding: 0 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    border-bottom: 3px solid #ffd700;
+}
+
+.header-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 75px;
+    gap: 15px;
+}
+
+/* ------ الشعار والعلامة التجارية ------ */
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 200px;
+}
+
+.brand-icon {
+    background: #ffd700;
+    color: #0f1a30;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.3);
+    transition: 0.3s;
+}
+.brand-icon:hover {
+    transform: rotate(10deg) scale(1.05);
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.brand-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.brand-subtitle {
+    font-size: 11px;
+    color: #a0b8d9;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* ------ قائمة التنقل ------ */
+.header-nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.nav-list li a {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+
+.nav-list li a i {
+    font-size: 15px;
+}
+
+.nav-list li a:hover {
+    background: rgba(255, 215, 0, 0.15);
+    color: #ffd700;
+    transform: translateY(-2px);
+}
+
+.nav-list li a:active {
+    transform: scale(0.95);
+}
+
+/* ------ قسم المستخدم (أيمن الهيدر) ------ */
+.header-user {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 200px;
+    justify-content: flex-end;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 14px 6px 10px;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: 0.3s;
+}
+.user-profile:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.user-avatar {
+    color: #ffd700;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.user-name {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.user-role {
+    color: #a0b8d9;
+    font-size: 11px;
+}
+
+/* ------ زر الخروج ------ */
+.logout-btn {
+    background: rgba(231, 74, 59, 0.15);
+    color: #ff6b6b;
+    padding: 8px 16px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(231, 74, 59, 0.2);
+    transition: all 0.3s ease;
+}
+.logout-btn:hover {
+    background: #e74a3b;
+    color: #ffffff;
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(231, 74, 59, 0.3);
+}
+
+/* ------ زر الـ Hamburger للجوال ------ */
+.mobile-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+/* ------ التجاوب مع شاشات الجوال والتابلت ------ */
+@media (max-width: 1024px) {
+    .header-container {
+        height: 65px;
+        padding: 0 10px;
+    }
+    .brand-title {
+        font-size: 17px;
+    }
+    .nav-list li a {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+    .nav-list li a i {
+        font-size: 13px;
+    }
+    .user-name {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .mobile-toggle {
+        display: block;
+    }
+
+    .header-nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        right: 0;
+        background: #0f1a30;
+        flex-direction: column;
+        padding: 15px 20px;
+        border-bottom: 3px solid #ffd700;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .header-nav.active {
+        display: flex;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 6px;
+        width: 100%;
+    }
+    .nav-list li a {
+        padding: 12px 16px;
+        font-size: 15px;
+        border-radius: 10px;
+        justify-content: flex-start;
+        background: rgba(255,255,255,0.03);
+    }
+    .nav-list li a:hover {
+        background: rgba(255, 215, 0, 0.12);
+    }
+
+    .header-user {
+        min-width: auto;
+        gap: 8px;
+    }
+    .user-info {
+        display: none;
+    }
+    .user-profile {
+        padding: 6px 10px;
+    }
+    .user-avatar {
+        font-size: 28px;
+    }
+    .logout-btn span {
+        display: none;
+    }
+    .logout-btn {
+        padding: 8px 12px;
+        font-size: 18px;
+    }
+    .brand-subtitle {
+        display: none;
+    }
+    .brand-title {
+        font-size: 16px;
+    }
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-header {
+        padding: 0 12px;
+    }
+    .header-container {
+        height: 58px;
+    }
+    .brand-title {
+        font-size: 14px;
+    }
+    .brand-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 15px;
+    }
+}
